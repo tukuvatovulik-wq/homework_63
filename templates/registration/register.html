@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<div class="auth-card"><h1>PhotoShare</h1><p class="muted">Создайте аккаунт</p><form method="post">{% csrf_token %}{{ form.as_p }}<button class="primary">Зарегистрироваться</button></form><p>Есть аккаунт? <a href="{% url 'login' %}">Войти</a></p></div>{% endblock %}
